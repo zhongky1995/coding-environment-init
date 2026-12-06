@@ -66,10 +66,10 @@ git clone https://github.com/zhongky1995/coding-environment-init.git \
 开发分支需要生成骨架时，可在本仓库中运行（Python 3.12）：
 
 ```bash
-python3 scripts/bootstrap_repo.py /path/to/project --preset guided
+python3 scripts/bootstrap_repo.py /path/to/project
 ```
 
-脚本默认保留已有目标文件，不修改 AGENTS，也不执行 Git 初始化、依赖安装或运行验证。已有等价文档时，由 Agent 直接维护，无需运行脚本。
+仅在确需完整骨架时运行。脚本默认使用 minimal 并保留已有目标文件，不修改 AGENTS，也不执行 Git 初始化、依赖安装或运行验证。已有等价文档时直接维护；需要拆分独立维护的执行记录时再选 guided。
 
 ## 能力边界与验证
 

@@ -42,5 +42,5 @@ description: 用于客户交付建档、软件正式开工（含原型转正式�
 - [客户交付初始化](references/client-delivery-init.md)：客户档案、范围、原件、新资料接收、混合交付与续接。
 - [软件开发初始化](references/development-init.md)：按实际缺口准备开工条件。
 - [执行与接续](references/execution-and-handoff.md)：实现和修改时消费有效设计、维护整体行为与质量，交接时保留判断依据；无需重跑初始化。
-- [生成物与迁移](references/scaffold-map.md)、[选档决策卡](references/preset-decision-card.md)：仅为开发分支选择模板或迁移记录时读取。
+- [生成物与迁移](references/scaffold-map.md)：确需生成开发文档或迁移记录时读取。
 - [注意力与记录职责](references/attention-layers.md)：维护 AGENTS、目录及项目记录职责时读取。

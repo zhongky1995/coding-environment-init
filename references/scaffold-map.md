@@ -4,11 +4,13 @@
 
 脚本在本技能的 scripts/bootstrap_repo.py。它创建缺失文档，可按显式选项补通用代码目录；不执行 Git、依赖安装、环境配置或运行验证。开发初始化由 Agent 按 repository-setup.md 完成，不能把脚本成功当准备就绪。
 
-| preset | 新空目录中的文档 |
-|---|---|
-| minimal（CLI 默认） | docs/ai/project-context.md、architecture-guardrails.md、current-task.md |
-| guided（日常推荐） | minimal + docs/plan/current-todo.md |
-| expanded | guided + docs/context/repo-map.md、docs/prd/current-prd.md、docs/architecture/current-architecture.md、docs/qa/current-qa-checklist.md |
+默认先复用或合并现有记录，缺一处就只补一处，不必运行脚本。确需成套骨架时：
+
+| preset | 何时选择 | 新空目录中的文档 |
+|---|---|---|
+| minimal（CLI 默认） | 需要完整基础骨架，没有独立维护需求 | docs/ai/project-context.md、architecture-guardrails.md、current-task.md |
+| guided | 长期约定与执行现场有不同维护责任或节奏，混写已造成冲突 | minimal + docs/plan/current-todo.md |
+| expanded | 本批需求、架构和 QA 确需分别作为维护或交付产物 | guided + docs/context/repo-map.md、docs/prd/current-prd.md、docs/architecture/current-architecture.md、docs/qa/current-qa-checklist.md |
 
 已有目标文件默认保留。expanded 的 PRD 或 architecture 目录已有 Markdown 时不另建对应默认文件；其他位置同义文档需 Agent 先识别并直接引用，不为选档复制另一套。
 

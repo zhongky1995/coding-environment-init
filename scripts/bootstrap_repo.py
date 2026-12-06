@@ -88,7 +88,7 @@ def parse_args() -> argparse.Namespace:
         "--preset",
         choices=["minimal", "guided", "expanded"],
         default="minimal",
-        help="Scaffold preset. Defaults to minimal for compatibility. Use guided for day-to-day AI coding.",
+        help="Scaffold preset. Defaults to minimal. Use guided only when execution needs a separate record.",
     )
     parser.add_argument(
         "--code-layout",
@@ -457,13 +457,9 @@ def main() -> int:
         ),
         "LOCAL_EXECUTION_SECTION": (
             "## 执行现场与交接\n\n"
-            "- 当前步骤/状态：\n"
-            "- 工作目录、分支/提交或快照、未提交改动与归属：\n"
-            "- 已完成/未完成、相关基线与已有失败：\n"
-            "- 验证：验收 ID、代码版本、环境/数据、操作、结果、证据位置：\n"
-            "- 决策与失败尝试的证据：\n"
-            "- 下一具体动作与需读文件：\n"
-            "- 当前阻塞与恢复安排（适用时）：\n"
+            "- 当前成果与版本、影响接手的改动和已知偏差：\n"
+            "- 实际验证与未验证项（相关操作、环境、结果和证据位置）：\n"
+            "- 下一动作；若替换旧入口或检查，说明去留及兼容条件：\n"
             if args.preset == "minimal"
             else ""
         ),
